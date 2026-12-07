@@ -1,0 +1,5 @@
+dist/
+*.o
+*.obj
+*.dll
+*.exe
