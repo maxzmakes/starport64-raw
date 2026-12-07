@@ -45,12 +45,3 @@ Output: `dist/starport64raw.dll` and `dist/mupen64plus-input-starport64raw.dll`.
 
 Nintendo 64 and N64 are trademarks of Nintendo. This project is not affiliated with Nintendo.
 Project64, RMG, simple64 and Mupen64Plus belong to their respective authors.
-
----
-
-# STARPORT64 Raw (Deutsch)
-
-Eingabe-Plugin für N64-Emulatoren. Über **STARPORT64**, den 4-in-1 N64-Controller-Adapter von MAXZ (maxzmakes), bekommt das
-Spiel exakt dieselben Controller-Werte wie an der echten Konsole, mit Belegung und Kalibrierung von der
-STARPORT64-Webseite. Geänderte Kopie der raphnetraw-Plugins von Raphael Assenat (raphnet), GNU GPL v3,
-nicht mit raphnet verbunden. Änderungen: `STARPORT64-CHANGES.md` in beiden Ordnern.
